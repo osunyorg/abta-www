@@ -18,3 +18,7 @@ Cache-Control = "max-age=31536000, no-transform, public"
 from = "/realisations/index.html"
 to = "/projets/"
 
+[[redirects]]
+from = "/realisations/2026-maison-noesya/index.html"
+to = "/projets/2026-maison-noesya/"
+
