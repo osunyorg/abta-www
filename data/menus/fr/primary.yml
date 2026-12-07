@@ -10,9 +10,9 @@ items:
   descendants_targets: []
   path: "/pages/a-propos"
   file: content/fr/pages/a-propos/_index.html
-- title: Réalisations
-  slug: realisations
-  target: "/realisations/"
+- title: Projets
+  slug: projets
+  target: "/projets/"
   kind: page
   new_tab: false
   children: []
